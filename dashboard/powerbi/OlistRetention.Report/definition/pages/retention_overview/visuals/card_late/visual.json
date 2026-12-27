@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "card_late",
   "position": {
-    "x": 520,
+    "x": 645.2,
     "y": 82,
-    "z": 6000,
+    "z": 5500,
     "height": 92,
-    "width": 240,
-    "tabOrder": 6000
+    "width": 198,
+    "tabOrder": 5500
   },
   "visual": {
     "visualType": "card",

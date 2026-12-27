@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "card_review",
   "position": {
-    "x": 770,
+    "x": 853.6,
     "y": 82,
-    "z": 7000,
+    "z": 6000,
     "height": 92,
-    "width": 240,
-    "tabOrder": 7000
+    "width": 198,
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "card",

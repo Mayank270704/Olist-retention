@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "card_new_customers",
   "position": {
-    "x": 270,
+    "x": 20,
     "y": 82,
-    "z": 5000,
+    "z": 4000,
     "height": 92,
-    "width": 240,
-    "tabOrder": 5000
+    "width": 198,
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "card",

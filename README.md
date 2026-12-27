@@ -1,5 +1,7 @@
 # What gets a first-time buyer to order again?
 
+**[Open the live dashboard](https://mayank270704.github.io/Olist-retention/dashboard/)**
+
 A retention analysis of about 99,000 real orders from Olist, a Brazilian online store, using SQL, Python and Power BI.
 
 **The problem.** Only 2 in 100 new customers buy again within 180 days. The store needs to know why, and where to spend its retention budget.

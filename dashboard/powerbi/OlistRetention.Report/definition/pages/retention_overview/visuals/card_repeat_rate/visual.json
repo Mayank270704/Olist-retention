@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "card_repeat_rate",
   "position": {
-    "x": 20,
+    "x": 436.8,
     "y": 82,
-    "z": 4000,
+    "z": 5000,
     "height": 92,
-    "width": 240,
-    "tabOrder": 4000
+    "width": 198,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "card",

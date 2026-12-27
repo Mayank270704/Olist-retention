@@ -1,0 +1,59 @@
+/// Every day from the first to the last month with orders
+table Date
+	lineageTag: 404ef3b3-080d-4f4a-ae65-70f17359e053
+	dataCategory: Time
+
+	/// One row per day
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: fdbbd41c-cb61-4750-a25b-77183a46d2c7
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Calendar year
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ccaf0a5-3a3d-439d-8322-0088cc5297f9
+		summarizeBy: none
+		sourceColumn: Year
+
+	/// Month and year, for example Jan 2017
+	column Month
+		dataType: string
+		lineageTag: 8fb58525-1e17-4c32-8a3a-572bc43d94c2
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Start'
+
+	/// First day of the month, used to sort Month
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 35b87209-50f8-4275-8376-bd6986bc5727
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    FirstDay = Date.StartOfMonth(List.Min(Orders[order_date])),
+				    LastDay = Date.EndOfMonth(List.Max(Orders[order_date])),
+				    Days = List.Dates(FirstDay, Duration.Days(LastDay - FirstDay) + 1, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    AddYear = Table.AddColumn(AsTable, "Year", each Date.Year([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddYear, "Month", each Date.ToText([Date], "MMM yyyy", "en-US"), type text),
+				    AddMonthStart = Table.AddColumn(AddMonth, "Month Start", each Date.StartOfMonth([Date]), type date)
+				in
+				    AddMonthStart
+
+	annotation PBI_ResultType = Table
+

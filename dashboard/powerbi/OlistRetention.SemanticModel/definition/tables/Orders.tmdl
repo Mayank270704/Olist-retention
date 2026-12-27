@@ -1,0 +1,104 @@
+/// One row per valid order
+table Orders
+	lineageTag: 9f2a55c4-e1cb-4849-8c5e-e2248e7ddc04
+
+	/// Value of the items ordered in R$, without freight. All orders, by order date.
+	measure 'Item Value' = SUM(Orders[item_value])
+		formatString: "R$ "#,##0
+		lineageTag: bfcabc5c-4b6a-4964-a79b-628991a9e4c1
+
+	/// Share of item value from orders placed on a later day than the first order.
+	measure 'Returning Share of Item Value' = DIVIDE(CALCULATE([Item Value], Orders[is_repeat_order] = TRUE()), [Item Value])
+		formatString: 0.00%
+		lineageTag: 0804e013-b576-4089-9892-e5ff119be59d
+
+	/// Links to Customers
+	column customer_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3c950534-bc2e-44f7-8fe7-35cd49239440
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	/// Date the order was placed
+	column order_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 968dff23-5924-41a4-8f96-fc5ea15fe870
+		summarizeBy: none
+		sourceColumn: order_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// State of this order. The slicers use the first order instead
+	column state
+		dataType: string
+		isHidden
+		lineageTag: 90d59f19-db5d-4c65-800c-79fdae6e135c
+		summarizeBy: none
+		sourceColumn: state
+
+	/// Category with the highest spend in this order
+	column category
+		dataType: string
+		lineageTag: fadaabe2-d9db-4a57-9c2e-03dc76968650
+		summarizeBy: none
+		sourceColumn: category
+
+	/// Item value in R$, without freight
+	column item_value
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 13ff9679-18ed-4754-a204-d5baaa3b07dc
+		summarizeBy: none
+		sourceColumn: item_value
+
+	/// Review of this order, 1 to 5
+	column review_score
+		dataType: int64
+		formatString: 0
+		lineageTag: b1cbccc6-1bb3-4204-bdb3-d676e3e4fa7b
+		summarizeBy: none
+		sourceColumn: review_score
+
+	/// True when placed on a later day than the first order
+	column is_repeat_order
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 659df988-5156-44bc-8e37-e328dcc54610
+		summarizeBy: none
+		sourceColumn: is_repeat_order
+
+	/// On time, Late or No delivery date
+	column delivery_status
+		dataType: string
+		lineageTag: 4ca847e9-7e5a-422f-bf2e-8af98f7463b6
+		summarizeBy: none
+		sourceColumn: delivery_status
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "orders.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    EmptyToNull = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {
+				        {"customer_key", Int64.Type},
+				        {"order_date", type date},
+				        {"state", type text},
+				        {"category", type text},
+				        {"item_value", Currency.Type},
+				        {"review_score", Int64.Type},
+				        {"is_late", type logical},
+				        {"is_repeat_order", type logical}
+				    }, "en-US"),
+				    NiceCategory = Table.ReplaceValue(Typed, "_", " ", Replacer.ReplaceText, {"category"}),
+				    Status = Table.AddColumn(NiceCategory, "delivery_status", each if [is_late] = null then "No delivery date" else if [is_late] then "Late" else "On time", type text),
+				    Result = Table.RemoveColumns(Status, {"is_late"})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+

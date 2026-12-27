@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repeat customers dashboard</title>
+<style>
+:root{color-scheme:light;--page:#f6f6f4;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e6e6e3;--blue:#257de0;--orange:#f47230}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--page:#111;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--blue:#338ced;--orange:#e76624}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.45 system-ui,"Segoe UI",sans-serif}
+main{max-width:1160px;margin:0 auto;padding:28px 16px 40px}
+h1{font-size:26px;margin:0 0 4px;line-height:1.2}h2{font-size:16px;margin:0}
+p{margin:0}.sub{color:var(--ink2);font-size:13.5px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;align-items:end}
+label{font-size:13px;color:var(--ink2);display:grid;gap:4px}
+select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--grid);border-radius:6px;padding:7px 10px;min-height:38px;max-width:100%}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--grid);border-radius:8px;padding:16px;min-width:0}
+.kpi b{display:block;font-size:28px;line-height:1.2;margin:4px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.wide{grid-column:1/-1}
+svg{display:block;width:100%;height:auto;margin-top:12px}
+svg text{fill:var(--ink2);font-size:12px}svg .v{fill:var(--ink)}
+.hit{fill:transparent}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--card);padding:7px 10px;border-radius:6px;font-size:13px;opacity:0;white-space:pre-line;z-index:5}
+details{margin-top:12px}summary{cursor:pointer}table{border-collapse:collapse;width:100%;margin-top:8px;font-size:13px;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:4px 8px;border-bottom:1px solid var(--grid)}td:first-child,th:first-child{text-align:left}
+.scroll{overflow-x:auto}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>What gets a first-time buyer to order again?</h1>
+<p class="sub">Olist store, Brazil. Customers who first bought from <span id="range"></span>. Repeat means a new order on a later day within 180 days.</p>
+<div class="filters">
+  <label>State<select id="state"></select></label>
+  <label>First category<select id="cat"></select></label>
+  <label>First order from<select id="from"></select></label>
+  <label>to<select id="to"></select></label>
+  <button id="reset">Reset filters</button>
+</div>
+<section class="kpis" id="kpis" aria-live="polite"></section>
+<section class="grid">
+  <div class="card wide"><h2>Repeat rate by month of first order</h2><p class="sub">Only full months in which every customer was followed for 180 days</p><div id="trend"></div></div>
+  <div class="card"><h2>Repeat rate by delivery of the first order</h2><p class="sub">% who ordered again</p><div id="delivery"></div></div>
+  <div class="card"><h2>1-star reviews by delivery of the first order</h2><p class="sub">% of reviews that gave 1 star</p><div id="stars"></div></div>
+  <div class="card wide"><h2>Repeat rate by first category</h2><p class="sub">Ten largest categories in the current filter, highest rate first. Groups under 400 customers are marked, because their rates jump around by luck.</p><div id="cats"></div></div>
+</section>
+<details class="card"><summary>Show the numbers as a table</summary><div class="scroll" id="table"></div></details>
+<p class="sub" style="margin-top:16px">Data to <span id="end"></span>. Source: Brazilian E-Commerce Public Dataset by Olist, CC BY-NC-SA 4.0. Rates show links, not proof of cause. The unfiltered rate is 2.00% here and 1.99% in the report, because this page leaves out the part-month of March 2018.</p>
+</main>
+<div id="tip" role="status"></div>
+<script>
+const D=/*DATA*/;
+// each row: month, state, category, delivery group (0-3, 4 = no delivery date), customers, came back, late, reviews, review sum, 1-star
+const $=id=>document.getElementById(id),pct=(a,b,d=2)=>b?(100*a/b).toFixed(d)+'%':'n/a',num=n=>n.toLocaleString('en-US');
+const nice=s=>{s=s.replaceAll('_',' ');return s[0].toUpperCase()+s.slice(1)};
+const mon=m=>new Date(m+'-15').toLocaleDateString('en-GB',{month:'short',year:'numeric'});
+const G=['On time or early','1-3 days late','4-7 days late','8+ days late'];
+function fill(el,vals,text,all){if(all)el.add(new Option(all,-1));vals.forEach((v,i)=>el.add(new Option(text(v),i)))}
+fill($('state'),D.states,s=>s,'All states');fill($('cat'),D.categories,nice,'All categories');
+fill($('from'),D.months,mon);fill($('to'),D.months,mon);
+function reset(){$('state').value=-1;$('cat').value=-1;$('from').value=0;$('to').value=D.months.length-1}
+const add=(t,r)=>{for(let i=0;i<6;i++)t[i]+=r[i+4];return t},zero=()=>[0,0,0,0,0,0];
+function group(rows,k,n){const o=Array.from({length:n},zero);rows.forEach(r=>{if(r[k]<n)add(o[r[k]],r)});return o}
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+function bars(el,items,color){
+  const W=Math.max(320,el.clientWidth),left=150,h=32,H=items.length*h+4,max=Math.max(...items.map(i=>i.v),.001),w=W-left-(items.some(i=>i.l.length>8)?(W>600?210:130):60);
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img">`+items.map((i,n)=>{const y=n*h+6,len=Math.max(i.v/max*w,1),r=Math.min(4,len);
+    return `<text x="${left-8}" y="${y+15}" text-anchor="end">${esc(i.n)}</text><path d="M${left} ${y}h${len-r}q${r} 0 ${r} ${r}v${20-2*r}q0 ${r} ${-r} ${r}h${r-len}z" fill="${color}"/><text class="v" x="${left+len+8}" y="${y+15}">${esc(i.l)}</text><rect class="hit" x="0" y="${y-6}" width="${W}" height="${h}" data-t="${esc(i.t)}"/>`}).join('')+'</svg>'}
+function line(el,pts){
+  const W=Math.max(320,el.clientWidth),H=250,L=44,R=20,T=14,B=30,max=Math.max(1,Math.ceil(Math.max(...pts.map(p=>p.v),0)*1.15)),x=i=>L+(pts.length<2?.5:i/(pts.length-1))*(W-L-R),y=v=>T+(1-v/max)*(H-T-B);
+  const step=max>6?Math.ceil(max/5):1;let s='';
+  for(let v=0;v<=max;v+=step)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${v}%</text>`;
+  pts.forEach((p,i)=>{if(i%Math.ceil(pts.length*80/(W-L-R))==0)s+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${mon(p.m)}</text>`});
+  s+=`<polyline points="${pts.map((p,i)=>x(i)+','+y(p.v)).join(' ')}" fill="none" stroke="var(--blue)" stroke-width="2"/>`;
+  pts.forEach((p,i)=>{const w=(W-L-R)/Math.max(pts.length-1,1);s+=`<circle cx="${x(i)}" cy="${y(p.v)}" r="4" fill="var(--blue)" stroke="var(--card)" stroke-width="2"/><rect class="hit" x="${x(i)-w/2}" y="0" width="${w}" height="${H}" data-t="${mon(p.m)}\n${p.v.toFixed(2)}% came back\n${num(p.n)} new customers"/>`});
+  el.innerHTML=pts.length?`<svg viewBox="0 0 ${W} ${H}" role="img">${s}</svg>`:'<p class="sub">No customers match these filters.</p>'}
+function draw(){
+  const s=+$('state').value,c=+$('cat').value;let a=+$('from').value,b=+$('to').value;if(a>b)[a,b]=[b,a];
+  const rows=D.rows.filter(r=>(s<0||r[1]==s)&&(c<0||r[2]==c)&&r[0]>=a&&r[0]<=b),t=rows.reduce(add,zero());
+  const known=rows.filter(r=>r[3]<4).reduce((n,r)=>n+r[4],0);
+  $('range').textContent=mon(D.months[a])+' to '+mon(D.months[b]);$('end').textContent=D.data_end;
+  $('kpis').innerHTML=[['Repeat rate, 180 days',pct(t[1],t[0]),num(t[1])+' came back'],['New customers',num(t[0]),'first order in this period'],['Late first orders',pct(t[2],known,1),'of delivered first orders'],['Average review',t[3]?(t[4]/t[3]).toFixed(2):'n/a','out of 5'],['1-star reviews',pct(t[5],t[3],1),'of first-order reviews']].map(k=>`<div class="card kpi"><span class="sub">${k[0]}</span><b>${k[1]}</b><span class="sub">${k[2]}</span></div>`).join('');
+  const m=group(rows,0,D.months.length).map((g,i)=>({m:D.months[i],v:g[0]?100*g[1]/g[0]:0,n:g[0]})).filter(p=>p.n);line($('trend'),m);
+  const d=group(rows,3,4);
+  bars($('delivery'),d.map((g,i)=>({n:G[i],v:g[0]?100*g[1]/g[0]:0,l:pct(g[1],g[0]),t:`${G[i]}\n${num(g[1])} of ${num(g[0])} customers came back`})),'var(--blue)');
+  bars($('stars'),d.map((g,i)=>({n:G[i],v:g[3]?100*g[5]/g[3]:0,l:pct(g[5],g[3],1),t:`${G[i]}\n${num(g[5])} of ${num(g[3])} reviews`})),'var(--orange)');
+  const k=group(rows,2,D.categories.length).map((g,i)=>({g,n:nice(D.categories[i])})).filter(x=>x.g[0]).sort((x,y)=>y.g[0]-x.g[0]).slice(0,10).sort((x,y)=>y.g[1]/y.g[0]-x.g[1]/x.g[0]);
+  bars($('cats'),k.map(x=>({n:x.n.length>21?x.n.slice(0,20)+'…':x.n,v:100*x.g[1]/x.g[0],l:`${pct(x.g[1],x.g[0])} of ${num(x.g[0])}${x.g[0]<400?' (small group)':''}`,t:`${x.n}\n${num(x.g[1])} of ${num(x.g[0])} came back`})),'var(--blue)');
+  $('table').innerHTML='<table><tr><th>Group</th><th>Customers</th><th>Came back</th><th>Repeat rate</th></tr>'+[...m.map(p=>[mon(p.m),p.n,Math.round(p.v*p.n/100)]),...d.map((g,i)=>[G[i],g[0],g[1]]),...k.map(x=>[x.n,x.g[0],x.g[1]])].map(r=>`<tr><td>${esc(r[0])}</td><td>${num(r[1])}</td><td>${num(r[2])}</td><td>${pct(r[2],r[1])}</td></tr>`).join('')+'</table>'}
+['state','cat','from','to'].forEach(i=>$(i).addEventListener('change',draw));$('reset').addEventListener('click',()=>{reset();draw()});
+document.addEventListener('pointermove',e=>{const t=e.target.dataset&&e.target.dataset.t,q=$('tip');q.style.opacity=t?1:0;if(t){q.textContent=t;q.style.left=Math.min(e.clientX+14,innerWidth-q.offsetWidth-8)+'px';q.style.top=Math.max(8,e.clientY-q.offsetHeight-10)+'px'}});
+reset();draw();addEventListener('resize',draw);
+</script>
+</body>
+</html>

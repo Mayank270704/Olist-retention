@@ -1,0 +1,13 @@
+relationship Orders_to_Customers
+	fromColumn: Orders.customer_key
+	toColumn: Customers.customer_key
+
+relationship Orders_to_Date
+	fromColumn: Orders.order_date
+	toColumn: Date.Date
+
+relationship Customers_to_Date_first_order
+	isActive: false
+	fromColumn: Customers.first_date
+	toColumn: Date.Date
+

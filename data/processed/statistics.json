@@ -1,0 +1,311 @@
+{
+ "late_raw": {
+  "gap_points": -0.44754997450116263,
+  "ci": [
+   -0.8147710725939635,
+   0.00803534789449124
+  ],
+  "p": 0.053230636297046725
+ },
+ "late_matched": {
+  "gap_points": -0.21505942783291696,
+  "ci": [
+   -0.6724658017588007,
+   0.24234694609296684
+  ],
+  "matched": 3893
+ },
+ "late_after_delivery": {
+  "on_time": 1.382674322585601,
+  "late": 0.9829280910501811,
+  "p": 0.0380612121507661,
+  "excluded_early": 174
+ },
+ "late_strict": {
+  "gap_points": -0.24888928550614015,
+  "ci": [
+   -0.6356098675101564,
+   0.13783129649787607
+  ],
+  "matched": 3836
+ },
+ "odds": [
+  {
+   "index": "several_items",
+   "odds_ratio": 1.3934383664524077,
+   "low": 1.161202502161886,
+   "high": 1.6721204763911728,
+   "p": 0.0003615705618165572
+  },
+  {
+   "index": "five_star",
+   "odds_ratio": 1.1731753614812812,
+   "low": 1.0341073673708212,
+   "high": 1.3309453855705797,
+   "p": 0.013103619410424828
+  },
+  {
+   "index": "late",
+   "odds_ratio": 0.9104285050622978,
+   "low": 0.6942341750948477,
+   "high": 1.1939488036824564,
+   "p": 0.49750759552889123
+  },
+  {
+   "index": "log_price",
+   "odds_ratio": 0.9712292988083387,
+   "low": 0.9051016694914094,
+   "high": 1.042188278576245,
+   "p": 0.41713190460096017
+  }
+ ],
+ "pseudo_r2": 0.013220809538950551,
+ "multi_matched": {
+  "gap_points": 0.5322604106956399,
+  "ci": [
+   0.08586625515352554,
+   0.9786545662377543
+  ],
+  "matched": 5474
+ },
+ "categories": [
+  {
+   "category": "cool_stuff",
+   "customers": 2644,
+   "repeat_pct": 1.021180030257186,
+   "low": 0.7027665288738852,
+   "high": 1.4817093817969815,
+   "p": 0.00025939263343533397,
+   "clear": true,
+   "p_adjusted": 0.0027667168259480667
+  },
+  {
+   "category": "consoles_games",
+   "customers": 758,
+   "repeat_pct": 1.3192612137203166,
+   "low": 0.718148854590894,
+   "high": 2.4113026270336335,
+   "p": 0.18306387563163845,
+   "clear": false,
+   "p_adjusted": 0.4179635479277535
+  },
+  {
+   "category": "luggage_accessories",
+   "customers": 718,
+   "repeat_pct": 1.392757660167131,
+   "low": 0.7582475060098961,
+   "high": 2.5446188685046716,
+   "p": 0.2487400839106182,
+   "clear": false,
+   "p_adjusted": 0.4560234871694667
+  },
+  {
+   "category": "computers_accessories",
+   "customers": 3944,
+   "repeat_pct": 1.5212981744421907,
+   "low": 1.1837581378238742,
+   "high": 1.953182899765012,
+   "p": 0.028900344415611044,
+   "clear": false,
+   "p_adjusted": 0.1271615154286886
+  },
+  {
+   "category": "auto",
+   "customers": 1948,
+   "repeat_pct": 1.5400410677618068,
+   "low": 1.0808647796689823,
+   "high": 2.1899674148304236,
+   "p": 0.14782015713839028,
+   "clear": false,
+   "p_adjusted": 0.4065054321305733
+  },
+  {
+   "category": "stationery",
+   "customers": 1408,
+   "repeat_pct": 1.5625,
+   "low": 1.03409221806936,
+   "high": 2.3544935556233826,
+   "p": 0.2446772515243787,
+   "clear": false,
+   "p_adjusted": 0.4560234871694667
+  },
+  {
+   "category": "office_furniture",
+   "customers": 803,
+   "repeat_pct": 1.61892901618929,
+   "low": 0.9485151942780672,
+   "high": 2.750037785920964,
+   "p": 0.44812375485878786,
+   "clear": false,
+   "p_adjusted": 0.594883147605709
+  },
+  {
+   "category": "housewares",
+   "customers": 3003,
+   "repeat_pct": 1.6650016650016652,
+   "low": 1.2652473467451737,
+   "high": 2.188258940261443,
+   "p": 0.18998343087625158,
+   "clear": false,
+   "p_adjusted": 0.4179635479277535
+  },
+  {
+   "category": "unknown",
+   "customers": 1064,
+   "repeat_pct": 1.6917293233082706,
+   "low": 1.072740724542493,
+   "high": 2.6582868068940884,
+   "p": 0.48170928359060694,
+   "clear": false,
+   "p_adjusted": 0.594883147605709
+  },
+  {
+   "category": "telephony",
+   "customers": 2679,
+   "repeat_pct": 1.7170586039567004,
+   "low": 1.2897889064951267,
+   "high": 2.2825973225004357,
+   "p": 0.2999088112336047,
+   "clear": false,
+   "p_adjusted": 0.48101517331932364
+  },
+  {
+   "category": "toys",
+   "customers": 2674,
+   "repeat_pct": 1.7202692595362752,
+   "low": 1.2922051231302527,
+   "high": 2.286851377955594,
+   "p": 0.3061005648395696,
+   "clear": false,
+   "p_adjusted": 0.48101517331932364
+  },
+  {
+   "category": "electronics",
+   "customers": 1439,
+   "repeat_pct": 1.7373175816539264,
+   "low": 1.1795020910512197,
+   "high": 2.552124727095621,
+   "p": 0.48672257531376195,
+   "clear": false,
+   "p_adjusted": 0.594883147605709
+  },
+  {
+   "category": "watches_gifts",
+   "customers": 2729,
+   "repeat_pct": 1.7588860388420668,
+   "low": 1.3292131655986004,
+   "high": 2.324180575865598,
+   "p": 0.37539210232586673,
+   "clear": false,
+   "p_adjusted": 0.5505750834112713
+  },
+  {
+   "category": "perfumery",
+   "customers": 2020,
+   "repeat_pct": 1.9801980198019802,
+   "low": 1.457563801516391,
+   "high": 2.6851252641354764,
+   "p": 0.9739780842688348,
+   "clear": false,
+   "p_adjusted": 0.9739780842688348
+  },
+  {
+   "category": "health_beauty",
+   "customers": 4484,
+   "repeat_pct": 2.007136485280999,
+   "low": 1.635852839004982,
+   "high": 2.4605810592861492,
+   "p": 0.9324109247690626,
+   "clear": false,
+   "p_adjusted": 0.9739780842688348
+  },
+  {
+   "category": "baby",
+   "customers": 1535,
+   "repeat_pct": 2.019543973941368,
+   "low": 1.4263606070029733,
+   "high": 2.8522776141918444,
+   "p": 0.9333947243535173,
+   "clear": false,
+   "p_adjusted": 0.9739780842688348
+  },
+  {
+   "category": "garden_tools",
+   "customers": 2360,
+   "repeat_pct": 2.1610169491525424,
+   "low": 1.6474561970463695,
+   "high": 2.830063157127991,
+   "p": 0.5438759611637289,
+   "clear": false,
+   "p_adjusted": 0.6297511129264229
+  },
+  {
+   "category": "furniture_decor",
+   "customers": 3819,
+   "repeat_pct": 2.4351924587588374,
+   "low": 1.9920401833220878,
+   "high": 2.9739376335884296,
+   "p": 0.041515941879283716,
+   "clear": false,
+   "p_adjusted": 0.13095795357885323
+  },
+  {
+   "category": "sports_leisure",
+   "customers": 4650,
+   "repeat_pct": 2.6881720430107525,
+   "low": 2.260907221639658,
+   "high": 3.193542850774686,
+   "p": 0.0003772795671747363,
+   "clear": true,
+   "p_adjusted": 0.0027667168259480667
+  },
+  {
+   "category": "bed_bath_table",
+   "customers": 5536,
+   "repeat_pct": 2.745664739884393,
+   "low": 2.346879980497492,
+   "high": 3.2099840761541674,
+   "p": 2.2877213477953388e-05,
+   "clear": true,
+   "p_adjusted": 0.0005032986965149745
+  },
+  {
+   "category": "pet_shop",
+   "customers": 844,
+   "repeat_pct": 2.962085308056872,
+   "low": 2.014281692955532,
+   "high": 4.336134208572207,
+   "p": 0.04166843977508966,
+   "clear": false,
+   "p_adjusted": 0.13095795357885323
+  },
+  {
+   "category": "fashion_bags_accessories",
+   "customers": 1177,
+   "repeat_pct": 3.3135089209855564,
+   "low": 2.4332608378380485,
+   "high": 4.49751367125051,
+   "p": 0.001020938172387402,
+   "clear": true,
+   "p_adjusted": 0.005615159948130711
+  }
+ ],
+ "ab_baseline_pct": 1.6471891004726027,
+ "ab_plan": [
+  {
+   "lift_points": 0.25,
+   "per_group": 43669,
+   "months_to_enrol": 13.7
+  },
+  {
+   "lift_points": 0.5,
+   "per_group": 11637,
+   "months_to_enrol": 3.6
+  },
+  {
+   "lift_points": 1.0,
+   "per_group": 3254,
+   "months_to_enrol": 1.0
+  }
+ ]
+}

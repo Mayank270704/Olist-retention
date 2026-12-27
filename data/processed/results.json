@@ -1,0 +1,1864 @@
+{
+ "headline": [
+  {
+   "mature_customers": 57282,
+   "came_back": 1140,
+   "repeat_180_pct": 1.99,
+   "naive_2plus_orders_pct": 4.02,
+   "same_day_split_pct": 1.17
+  }
+ ],
+ "monthly_trend": [
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "repeat_pct": 1.73,
+   "change_vs_prev": null,
+   "avg_3_months": 1.73
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "repeat_pct": 1.66,
+   "change_vs_prev": -0.07,
+   "avg_3_months": 1.69
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "repeat_pct": 1.83,
+   "change_vs_prev": 0.17,
+   "avg_3_months": 1.74
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "repeat_pct": 2.02,
+   "change_vs_prev": 0.19,
+   "avg_3_months": 1.84
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "repeat_pct": 2.4,
+   "change_vs_prev": 0.38,
+   "avg_3_months": 2.08
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "repeat_pct": 2.29,
+   "change_vs_prev": -0.11,
+   "avg_3_months": 2.24
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "repeat_pct": 2.04,
+   "change_vs_prev": -0.25,
+   "avg_3_months": 2.24
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "repeat_pct": 2.47,
+   "change_vs_prev": 0.43,
+   "avg_3_months": 2.27
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "repeat_pct": 2.6,
+   "change_vs_prev": 0.13,
+   "avg_3_months": 2.37
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "repeat_pct": 1.78,
+   "change_vs_prev": -0.83,
+   "avg_3_months": 2.28
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "repeat_pct": 1.84,
+   "change_vs_prev": 0.06,
+   "avg_3_months": 2.07
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "repeat_pct": 1.67,
+   "change_vs_prev": -0.16,
+   "avg_3_months": 1.76
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "repeat_pct": 1.77,
+   "change_vs_prev": 0.1,
+   "avg_3_months": 1.76
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "repeat_pct": 1.97,
+   "change_vs_prev": 0.2,
+   "avg_3_months": 1.8
+  }
+ ],
+ "cohort_grid": [
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 1,
+   "active_pct": 0.399
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 2,
+   "active_pct": 0.266
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 3,
+   "active_pct": 0.133
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 4,
+   "active_pct": 0.399
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 5,
+   "active_pct": 0.133
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 6,
+   "active_pct": 0.399
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 7,
+   "active_pct": 0.133
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 8,
+   "active_pct": 0.133
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 9,
+   "active_pct": 0.0
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 10,
+   "active_pct": 0.399
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 11,
+   "active_pct": 0.133
+  },
+  {
+   "cohort_month": "2017-01-01T00:00:00.000",
+   "new_customers": 752,
+   "month_n": 12,
+   "active_pct": 0.665
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 1,
+   "active_pct": 0.237
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 2,
+   "active_pct": 0.296
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 3,
+   "active_pct": 0.118
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 4,
+   "active_pct": 0.414
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 5,
+   "active_pct": 0.118
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 6,
+   "active_pct": 0.237
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 7,
+   "active_pct": 0.178
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 8,
+   "active_pct": 0.118
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 9,
+   "active_pct": 0.178
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 10,
+   "active_pct": 0.118
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 11,
+   "active_pct": 0.296
+  },
+  {
+   "cohort_month": "2017-02-01T00:00:00.000",
+   "new_customers": 1690,
+   "month_n": 12,
+   "active_pct": 0.118
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 1,
+   "active_pct": 0.506
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 2,
+   "active_pct": 0.35
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 3,
+   "active_pct": 0.389
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 4,
+   "active_pct": 0.35
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 5,
+   "active_pct": 0.156
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 6,
+   "active_pct": 0.156
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 7,
+   "active_pct": 0.311
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 8,
+   "active_pct": 0.35
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 9,
+   "active_pct": 0.078
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 10,
+   "active_pct": 0.389
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 11,
+   "active_pct": 0.117
+  },
+  {
+   "cohort_month": "2017-03-01T00:00:00.000",
+   "new_customers": 2571,
+   "month_n": 12,
+   "active_pct": 0.233
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 1,
+   "active_pct": 0.602
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 2,
+   "active_pct": 0.215
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 3,
+   "active_pct": 0.172
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 4,
+   "active_pct": 0.301
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 5,
+   "active_pct": 0.258
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 6,
+   "active_pct": 0.344
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 7,
+   "active_pct": 0.301
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 8,
+   "active_pct": 0.301
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 9,
+   "active_pct": 0.172
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 10,
+   "active_pct": 0.258
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 11,
+   "active_pct": 0.086
+  },
+  {
+   "cohort_month": "2017-04-01T00:00:00.000",
+   "new_customers": 2325,
+   "month_n": 12,
+   "active_pct": 0.086
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 1,
+   "active_pct": 0.48
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 2,
+   "active_pct": 0.48
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 3,
+   "active_pct": 0.395
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 4,
+   "active_pct": 0.311
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 5,
+   "active_pct": 0.339
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 6,
+   "active_pct": 0.424
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 7,
+   "active_pct": 0.141
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 8,
+   "active_pct": 0.254
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 9,
+   "active_pct": 0.254
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 10,
+   "active_pct": 0.254
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 11,
+   "active_pct": 0.339
+  },
+  {
+   "cohort_month": "2017-05-01T00:00:00.000",
+   "new_customers": 3541,
+   "month_n": 12,
+   "active_pct": 0.254
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 1,
+   "active_pct": 0.451
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 2,
+   "active_pct": 0.355
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 3,
+   "active_pct": 0.387
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 4,
+   "active_pct": 0.258
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 5,
+   "active_pct": 0.387
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 6,
+   "active_pct": 0.355
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 7,
+   "active_pct": 0.226
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 8,
+   "active_pct": 0.129
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 9,
+   "active_pct": 0.226
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 10,
+   "active_pct": 0.322
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 11,
+   "active_pct": 0.322
+  },
+  {
+   "cohort_month": "2017-06-01T00:00:00.000",
+   "new_customers": 3102,
+   "month_n": 12,
+   "active_pct": 0.161
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 1,
+   "active_pct": 0.523
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 2,
+   "active_pct": 0.34
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 3,
+   "active_pct": 0.235
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 4,
+   "active_pct": 0.288
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 5,
+   "active_pct": 0.209
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 6,
+   "active_pct": 0.314
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 7,
+   "active_pct": 0.105
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 8,
+   "active_pct": 0.183
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 9,
+   "active_pct": 0.262
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 10,
+   "active_pct": 0.209
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 11,
+   "active_pct": 0.288
+  },
+  {
+   "cohort_month": "2017-07-01T00:00:00.000",
+   "new_customers": 3822,
+   "month_n": 12,
+   "active_pct": 0.131
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 1,
+   "active_pct": 0.678
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 2,
+   "active_pct": 0.339
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 3,
+   "active_pct": 0.266
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 4,
+   "active_pct": 0.363
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 5,
+   "active_pct": 0.533
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 6,
+   "active_pct": 0.291
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 7,
+   "active_pct": 0.266
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 8,
+   "active_pct": 0.145
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 9,
+   "active_pct": 0.145
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 10,
+   "active_pct": 0.242
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 11,
+   "active_pct": 0.194
+  },
+  {
+   "cohort_month": "2017-08-01T00:00:00.000",
+   "new_customers": 4130,
+   "month_n": 12,
+   "active_pct": 0.121
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 1,
+   "active_pct": 0.687
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 2,
+   "active_pct": 0.54
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 3,
+   "active_pct": 0.294
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 4,
+   "active_pct": 0.442
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 5,
+   "active_pct": 0.221
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 6,
+   "active_pct": 0.221
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 7,
+   "active_pct": 0.245
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 8,
+   "active_pct": 0.294
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 9,
+   "active_pct": 0.172
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 10,
+   "active_pct": 0.27
+  },
+  {
+   "cohort_month": "2017-09-01T00:00:00.000",
+   "new_customers": 4075,
+   "month_n": 11,
+   "active_pct": 0.074
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 1,
+   "active_pct": 0.706
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 2,
+   "active_pct": 0.25
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 3,
+   "active_pct": 0.091
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 4,
+   "active_pct": 0.228
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 5,
+   "active_pct": 0.205
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 6,
+   "active_pct": 0.205
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 7,
+   "active_pct": 0.364
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 8,
+   "active_pct": 0.273
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 9,
+   "active_pct": 0.205
+  },
+  {
+   "cohort_month": "2017-10-01T00:00:00.000",
+   "new_customers": 4392,
+   "month_n": 10,
+   "active_pct": 0.205
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 1,
+   "active_pct": 0.556
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 2,
+   "active_pct": 0.389
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 3,
+   "active_pct": 0.167
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 4,
+   "active_pct": 0.195
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 5,
+   "active_pct": 0.181
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 6,
+   "active_pct": 0.111
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 7,
+   "active_pct": 0.195
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 8,
+   "active_pct": 0.125
+  },
+  {
+   "cohort_month": "2017-11-01T00:00:00.000",
+   "new_customers": 7190,
+   "month_n": 9,
+   "active_pct": 0.056
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 1,
+   "active_pct": 0.221
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 2,
+   "active_pct": 0.276
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 3,
+   "active_pct": 0.349
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 4,
+   "active_pct": 0.257
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 5,
+   "active_pct": 0.202
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 6,
+   "active_pct": 0.165
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 7,
+   "active_pct": 0.037
+  },
+  {
+   "cohort_month": "2017-12-01T00:00:00.000",
+   "new_customers": 5439,
+   "month_n": 8,
+   "active_pct": 0.221
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 1,
+   "active_pct": 0.331
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 2,
+   "active_pct": 0.36
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 3,
+   "active_pct": 0.288
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 4,
+   "active_pct": 0.288
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 5,
+   "active_pct": 0.158
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 6,
+   "active_pct": 0.173
+  },
+  {
+   "cohort_month": "2018-01-01T00:00:00.000",
+   "new_customers": 6951,
+   "month_n": 7,
+   "active_pct": 0.23
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 1,
+   "active_pct": 0.362
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 2,
+   "active_pct": 0.393
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 3,
+   "active_pct": 0.299
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 4,
+   "active_pct": 0.267
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 5,
+   "active_pct": 0.22
+  },
+  {
+   "cohort_month": "2018-02-01T00:00:00.000",
+   "new_customers": 6357,
+   "month_n": 6,
+   "active_pct": 0.204
+  },
+  {
+   "cohort_month": "2018-03-01T00:00:00.000",
+   "new_customers": 6931,
+   "month_n": 1,
+   "active_pct": 0.404
+  },
+  {
+   "cohort_month": "2018-03-01T00:00:00.000",
+   "new_customers": 6931,
+   "month_n": 2,
+   "active_pct": 0.303
+  },
+  {
+   "cohort_month": "2018-03-01T00:00:00.000",
+   "new_customers": 6931,
+   "month_n": 3,
+   "active_pct": 0.289
+  },
+  {
+   "cohort_month": "2018-03-01T00:00:00.000",
+   "new_customers": 6931,
+   "month_n": 4,
+   "active_pct": 0.13
+  },
+  {
+   "cohort_month": "2018-03-01T00:00:00.000",
+   "new_customers": 6931,
+   "month_n": 5,
+   "active_pct": 0.115
+  },
+  {
+   "cohort_month": "2018-04-01T00:00:00.000",
+   "new_customers": 6698,
+   "month_n": 1,
+   "active_pct": 0.582
+  },
+  {
+   "cohort_month": "2018-04-01T00:00:00.000",
+   "new_customers": 6698,
+   "month_n": 2,
+   "active_pct": 0.314
+  },
+  {
+   "cohort_month": "2018-04-01T00:00:00.000",
+   "new_customers": 6698,
+   "month_n": 3,
+   "active_pct": 0.239
+  },
+  {
+   "cohort_month": "2018-04-01T00:00:00.000",
+   "new_customers": 6698,
+   "month_n": 4,
+   "active_pct": 0.134
+  },
+  {
+   "cohort_month": "2018-05-01T00:00:00.000",
+   "new_customers": 6586,
+   "month_n": 1,
+   "active_pct": 0.516
+  },
+  {
+   "cohort_month": "2018-05-01T00:00:00.000",
+   "new_customers": 6586,
+   "month_n": 2,
+   "active_pct": 0.258
+  },
+  {
+   "cohort_month": "2018-05-01T00:00:00.000",
+   "new_customers": 6586,
+   "month_n": 3,
+   "active_pct": 0.197
+  },
+  {
+   "cohort_month": "2018-06-01T00:00:00.000",
+   "new_customers": 5920,
+   "month_n": 1,
+   "active_pct": 0.422
+  },
+  {
+   "cohort_month": "2018-06-01T00:00:00.000",
+   "new_customers": 5920,
+   "month_n": 2,
+   "active_pct": 0.27
+  },
+  {
+   "cohort_month": "2018-07-01T00:00:00.000",
+   "new_customers": 6016,
+   "month_n": 1,
+   "active_pct": 0.515
+  }
+ ],
+ "days_to_return": [
+  {
+   "returners": 1140,
+   "mean_days": 68.8,
+   "p25": 20.0,
+   "median_days": 57.0,
+   "p75": 113.0,
+   "within_30_pct": 32.8
+  }
+ ],
+ "revenue_mix": [
+  {
+   "month": "2017-01-01T00:00:00.000",
+   "item_value": 120098.0,
+   "from_returning_pct": 0.09
+  },
+  {
+   "month": "2017-02-01T00:00:00.000",
+   "item_value": 244959.0,
+   "from_returning_pct": 0.28
+  },
+  {
+   "month": "2017-03-01T00:00:00.000",
+   "item_value": 368341.0,
+   "from_returning_pct": 0.34
+  },
+  {
+   "month": "2017-04-01T00:00:00.000",
+   "item_value": 353843.0,
+   "from_returning_pct": 0.85
+  },
+  {
+   "month": "2017-05-01T00:00:00.000",
+   "item_value": 503159.0,
+   "from_returning_pct": 1.44
+  },
+  {
+   "month": "2017-06-01T00:00:00.000",
+   "item_value": 429917.0,
+   "from_returning_pct": 1.39
+  },
+  {
+   "month": "2017-07-01T00:00:00.000",
+   "item_value": 492287.0,
+   "from_returning_pct": 1.74
+  },
+  {
+   "month": "2017-08-01T00:00:00.000",
+   "item_value": 568246.0,
+   "from_returning_pct": 1.9
+  },
+  {
+   "month": "2017-09-01T00:00:00.000",
+   "item_value": 621416.0,
+   "from_returning_pct": 2.28
+  },
+  {
+   "month": "2017-10-01T00:00:00.000",
+   "item_value": 660180.0,
+   "from_returning_pct": 1.88
+  },
+  {
+   "month": "2017-11-01T00:00:00.000",
+   "item_value": 1003862.0,
+   "from_returning_pct": 1.81
+  },
+  {
+   "month": "2017-12-01T00:00:00.000",
+   "item_value": 742184.0,
+   "from_returning_pct": 2.59
+  },
+  {
+   "month": "2018-01-01T00:00:00.000",
+   "item_value": 945456.0,
+   "from_returning_pct": 2.23
+  },
+  {
+   "month": "2018-02-01T00:00:00.000",
+   "item_value": 837895.0,
+   "from_returning_pct": 1.96
+  },
+  {
+   "month": "2018-03-01T00:00:00.000",
+   "item_value": 981051.0,
+   "from_returning_pct": 2.09
+  },
+  {
+   "month": "2018-04-01T00:00:00.000",
+   "item_value": 993593.0,
+   "from_returning_pct": 2.52
+  },
+  {
+   "month": "2018-05-01T00:00:00.000",
+   "item_value": 992872.0,
+   "from_returning_pct": 3.12
+  },
+  {
+   "month": "2018-06-01T00:00:00.000",
+   "item_value": 863266.0,
+   "from_returning_pct": 3.27
+  },
+  {
+   "month": "2018-07-01T00:00:00.000",
+   "item_value": 878044.0,
+   "from_returning_pct": 2.65
+  },
+  {
+   "month": "2018-08-01T00:00:00.000",
+   "item_value": 848860.0,
+   "from_returning_pct": 2.88
+  }
+ ],
+ "by_delivery": [
+  {
+   "delivery": "0. On time or early",
+   "customers": 52230,
+   "avg_review": 4.27,
+   "one_star_pct": 6.7,
+   "repeat_pct": 2.03
+  },
+  {
+   "delivery": "1. 1-3 days late",
+   "customers": 1039,
+   "avg_review": 3.19,
+   "one_star_pct": 27.4,
+   "repeat_pct": 1.83
+  },
+  {
+   "delivery": "2. 4-7 days late",
+   "customers": 1025,
+   "avg_review": 2.04,
+   "one_star_pct": 61.0,
+   "repeat_pct": 1.37
+  },
+  {
+   "delivery": "3. 8+ days late",
+   "customers": 1860,
+   "avg_review": 1.66,
+   "one_star_pct": 71.4,
+   "repeat_pct": 1.56
+  }
+ ],
+ "by_review": [
+  {
+   "review_score": 1,
+   "customers": 6397,
+   "repeat_pct": 1.67
+  },
+  {
+   "review_score": 2,
+   "customers": 1865,
+   "repeat_pct": 1.5
+  },
+  {
+   "review_score": 3,
+   "customers": 4963,
+   "repeat_pct": 1.95
+  },
+  {
+   "review_score": 4,
+   "customers": 11261,
+   "repeat_pct": 1.84
+  },
+  {
+   "review_score": 5,
+   "customers": 32329,
+   "repeat_pct": 2.15
+  }
+ ],
+ "by_price": [
+  {
+   "band": 1,
+   "from_value": 2.29,
+   "to_value": 39.0,
+   "customers": 11456,
+   "repeat_pct": 2.1
+  },
+  {
+   "band": 2,
+   "from_value": 39.0,
+   "to_value": 65.9,
+   "customers": 11456,
+   "repeat_pct": 1.92
+  },
+  {
+   "band": 3,
+   "from_value": 65.9,
+   "to_value": 104.0,
+   "customers": 11455,
+   "repeat_pct": 2.02
+  },
+  {
+   "band": 4,
+   "from_value": 104.0,
+   "to_value": 175.8,
+   "customers": 11455,
+   "repeat_pct": 1.76
+  },
+  {
+   "band": 5,
+   "from_value": 175.8,
+   "to_value": 13440.0,
+   "customers": 11455,
+   "repeat_pct": 2.15
+  }
+ ],
+ "by_category": [
+  {
+   "category": "fashion_bags_accessories",
+   "customers": 1177,
+   "came_back": 39,
+   "repeat_pct": 3.31,
+   "rank": 1
+  },
+  {
+   "category": "pet_shop",
+   "customers": 844,
+   "came_back": 25,
+   "repeat_pct": 2.96,
+   "rank": 2
+  },
+  {
+   "category": "bed_bath_table",
+   "customers": 5536,
+   "came_back": 152,
+   "repeat_pct": 2.75,
+   "rank": 3
+  },
+  {
+   "category": "sports_leisure",
+   "customers": 4650,
+   "came_back": 125,
+   "repeat_pct": 2.69,
+   "rank": 4
+  },
+  {
+   "category": "furniture_decor",
+   "customers": 3819,
+   "came_back": 93,
+   "repeat_pct": 2.44,
+   "rank": 5
+  },
+  {
+   "category": "garden_tools",
+   "customers": 2360,
+   "came_back": 51,
+   "repeat_pct": 2.16,
+   "rank": 6
+  },
+  {
+   "category": "baby",
+   "customers": 1535,
+   "came_back": 31,
+   "repeat_pct": 2.02,
+   "rank": 7
+  },
+  {
+   "category": "health_beauty",
+   "customers": 4484,
+   "came_back": 90,
+   "repeat_pct": 2.01,
+   "rank": 8
+  },
+  {
+   "category": "perfumery",
+   "customers": 2020,
+   "came_back": 40,
+   "repeat_pct": 1.98,
+   "rank": 9
+  },
+  {
+   "category": "watches_gifts",
+   "customers": 2729,
+   "came_back": 48,
+   "repeat_pct": 1.76,
+   "rank": 10
+  },
+  {
+   "category": "electronics",
+   "customers": 1439,
+   "came_back": 25,
+   "repeat_pct": 1.74,
+   "rank": 11
+  },
+  {
+   "category": "toys",
+   "customers": 2674,
+   "came_back": 46,
+   "repeat_pct": 1.72,
+   "rank": 12
+  },
+  {
+   "category": "telephony",
+   "customers": 2679,
+   "came_back": 46,
+   "repeat_pct": 1.72,
+   "rank": 13
+  },
+  {
+   "category": "unknown",
+   "customers": 1064,
+   "came_back": 18,
+   "repeat_pct": 1.69,
+   "rank": 14
+  },
+  {
+   "category": "housewares",
+   "customers": 3003,
+   "came_back": 50,
+   "repeat_pct": 1.67,
+   "rank": 15
+  },
+  {
+   "category": "office_furniture",
+   "customers": 803,
+   "came_back": 13,
+   "repeat_pct": 1.62,
+   "rank": 16
+  },
+  {
+   "category": "stationery",
+   "customers": 1408,
+   "came_back": 22,
+   "repeat_pct": 1.56,
+   "rank": 17
+  },
+  {
+   "category": "auto",
+   "customers": 1948,
+   "came_back": 30,
+   "repeat_pct": 1.54,
+   "rank": 18
+  },
+  {
+   "category": "computers_accessories",
+   "customers": 3944,
+   "came_back": 60,
+   "repeat_pct": 1.52,
+   "rank": 19
+  },
+  {
+   "category": "luggage_accessories",
+   "customers": 718,
+   "came_back": 10,
+   "repeat_pct": 1.39,
+   "rank": 20
+  },
+  {
+   "category": "consoles_games",
+   "customers": 758,
+   "came_back": 10,
+   "repeat_pct": 1.32,
+   "rank": 21
+  },
+  {
+   "category": "cool_stuff",
+   "customers": 2644,
+   "came_back": 27,
+   "repeat_pct": 1.02,
+   "rank": 22
+  }
+ ],
+ "by_state": [
+  {
+   "state": "SP",
+   "customers": 22698,
+   "late_pct": 4.3,
+   "repeat_pct": 2.22
+  },
+  {
+   "state": "RJ",
+   "customers": 7787,
+   "late_pct": 13.9,
+   "repeat_pct": 2.09
+  },
+  {
+   "state": "MG",
+   "customers": 6874,
+   "late_pct": 4.1,
+   "repeat_pct": 1.88
+  },
+  {
+   "state": "RS",
+   "customers": 3318,
+   "late_pct": 6.5,
+   "repeat_pct": 1.87
+  },
+  {
+   "state": "PR",
+   "customers": 2901,
+   "late_pct": 4.1,
+   "repeat_pct": 1.62
+  },
+  {
+   "state": "SC",
+   "customers": 2238,
+   "late_pct": 10.2,
+   "repeat_pct": 1.47
+  },
+  {
+   "state": "BA",
+   "customers": 1986,
+   "late_pct": 10.9,
+   "repeat_pct": 1.61
+  },
+  {
+   "state": "GO",
+   "customers": 1221,
+   "late_pct": 6.8,
+   "repeat_pct": 2.05
+  },
+  {
+   "state": "ES",
+   "customers": 1219,
+   "late_pct": 8.5,
+   "repeat_pct": 2.38
+  },
+  {
+   "state": "DF",
+   "customers": 1193,
+   "late_pct": 4.9,
+   "repeat_pct": 1.68
+  },
+  {
+   "state": "PE",
+   "customers": 972,
+   "late_pct": 9.8,
+   "repeat_pct": 1.54
+  },
+  {
+   "state": "CE",
+   "customers": 826,
+   "late_pct": 13.0,
+   "repeat_pct": 1.09
+  },
+  {
+   "state": "PA",
+   "customers": 627,
+   "late_pct": 8.2,
+   "repeat_pct": 1.12
+  },
+  {
+   "state": "MT",
+   "customers": 559,
+   "late_pct": 7.3,
+   "repeat_pct": 2.86
+  },
+  {
+   "state": "MA",
+   "customers": 481,
+   "late_pct": 17.6,
+   "repeat_pct": 1.04
+  },
+  {
+   "state": "MS",
+   "customers": 421,
+   "late_pct": 6.7,
+   "repeat_pct": 1.9
+  }
+ ],
+ "by_basket": [
+  {
+   "items_3_means_3plus": 1,
+   "customers": 51643,
+   "repeat_pct": 1.91
+  },
+  {
+   "items_3_means_3plus": 2,
+   "customers": 4362,
+   "repeat_pct": 2.43
+  },
+  {
+   "items_3_means_3plus": 3,
+   "customers": 1272,
+   "repeat_pct": 3.69
+  }
+ ],
+ "happy_path": [
+  {
+   "customers": 31653,
+   "repeat_pct": 2.14
+  }
+ ],
+ "same_category_return": [
+  {
+   "returners": 1140,
+   "same_category_pct": 42.4
+  }
+ ],
+ "late_cities": [
+  {
+   "city": "Rio De Janeiro",
+   "state": "RJ",
+   "delivered": 6601,
+   "late": 706,
+   "late_pct": 10.7,
+   "excess_late": 278.0,
+   "late_review": 1.84
+  },
+  {
+   "city": "Salvador",
+   "state": "BA",
+   "delivered": 1188,
+   "late": 174,
+   "late_pct": 14.6,
+   "excess_late": 95.0,
+   "late_review": 2.08
+  },
+  {
+   "city": "Fortaleza",
+   "state": "CE",
+   "delivered": 618,
+   "late": 94,
+   "late_pct": 15.2,
+   "excess_late": 52.0,
+   "late_review": 2.04
+  },
+  {
+   "city": "Porto Alegre",
+   "state": "RS",
+   "delivered": 1341,
+   "late": 136,
+   "late_pct": 10.1,
+   "excess_late": 46.0,
+   "late_review": 2.08
+  },
+  {
+   "city": "Niteroi",
+   "state": "RJ",
+   "delivered": 825,
+   "late": 96,
+   "late_pct": 11.6,
+   "excess_late": 40.0,
+   "late_review": 1.93
+  }
+ ],
+ "segments": [
+  {
+   "segment": "1. Active repeat",
+   "customers": 1097,
+   "pct_customers": 1.2,
+   "avg_spend": 274.81,
+   "pct_spend": 2.2
+  },
+  {
+   "segment": "2. Lapsed repeat",
+   "customers": 967,
+   "pct_customers": 1.0,
+   "avg_spend": 268.26,
+   "pct_spend": 1.9
+  },
+  {
+   "segment": "3. New, high value",
+   "customers": 4193,
+   "pct_customers": 4.4,
+   "avg_spend": 356.62,
+   "pct_spend": 11.1
+  },
+  {
+   "segment": "4. New, other",
+   "customers": 13648,
+   "pct_customers": 14.4,
+   "avg_spend": 70.88,
+   "pct_spend": 7.2
+  },
+  {
+   "segment": "5. Cooling (91-180 days)",
+   "customers": 19377,
+   "pct_customers": 20.4,
+   "avg_spend": 143.9,
+   "pct_spend": 20.7
+  },
+  {
+   "segment": "6. One-time, gone (180+ days)",
+   "customers": 55708,
+   "pct_customers": 58.6,
+   "avg_spend": 137.9,
+   "pct_spend": 56.9
+  }
+ ],
+ "impact_inputs": [
+  {
+   "new_customers_per_month": 6393.0,
+   "repeat_order_mean": 127.26,
+   "repeat_order_median": 89.9,
+   "late_customers": 3924,
+   "late_share_pct": 6.99,
+   "late_gap_points": 0.448,
+   "a_extra_customers_per_month": 2.0,
+   "a_value_per_month": 254.0,
+   "b_value_half_point": 4068.0,
+   "b_value_one_point": 8136.0
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": "Low",
+   "lift_points": 0.25,
+   "extra_sales": 2034.0,
+   "reminder_profit": 407.0,
+   "coupon_profit": -1416.0,
+   "coupon_break_even_points": 1.99
+  },
+  {
+   "scenario": "Expected",
+   "lift_points": 0.5,
+   "extra_sales": 4068.0,
+   "reminder_profit": 814.0,
+   "coupon_profit": -1212.0,
+   "coupon_break_even_points": 1.99
+  },
+  {
+   "scenario": "High",
+   "lift_points": 1.0,
+   "extra_sales": 8136.0,
+   "reminder_profit": 1627.0,
+   "coupon_profit": -806.0,
+   "coupon_break_even_points": 1.99
+  }
+ ],
+ "data_checks": [
+  {
+   "check_name": "Clean orders with a duplicated order_id",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": "A bad join would multiply rows and inflate revenue"
+  },
+  {
+   "check_name": "review_id used for more than one order",
+   "severity": "warn",
+   "found": 814.0,
+   "allowed": 1000.0,
+   "passed": true,
+   "note": "Known source issue, so review_id is never used as a key"
+  },
+  {
+   "check_name": "Orders with more than one review",
+   "severity": "warn",
+   "found": 547.0,
+   "allowed": 1000.0,
+   "passed": true,
+   "note": "Kept the latest answer"
+  },
+  {
+   "check_name": "Raw orders with no items",
+   "severity": "warn",
+   "found": 775.0,
+   "allowed": 1000.0,
+   "passed": true,
+   "note": "Almost all are cancelled or unavailable orders"
+  },
+  {
+   "check_name": "Valid orders with no items",
+   "severity": "warn",
+   "found": 8.0,
+   "allowed": 50.0,
+   "passed": true,
+   "note": "Kept in customer counts, no revenue"
+  },
+  {
+   "check_name": "Products with no category",
+   "severity": "warn",
+   "found": 610.0,
+   "allowed": 1000.0,
+   "passed": true,
+   "note": "Labelled unknown"
+  },
+  {
+   "check_name": "Marked delivered but no delivery date",
+   "severity": "warn",
+   "found": 8.0,
+   "allowed": 50.0,
+   "passed": true,
+   "note": "Left out of late / on-time comparisons"
+  },
+  {
+   "check_name": "Orders with a missing customer or date key",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": "Foreign keys in 01_schema.sql also reject orphan rows on load"
+  },
+  {
+   "check_name": "Valid orders with no payment",
+   "severity": "warn",
+   "found": 1.0,
+   "allowed": 5.0,
+   "passed": true,
+   "note": "Kept: item value does not use payments"
+  },
+  {
+   "check_name": "Orders delivered before they were bought",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": "Would mean broken dates"
+  },
+  {
+   "check_name": "Review scores outside 1 to 5",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check_name": "Negative prices or freight",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": ""
+  },
+  {
+   "check_name": "Item value lost between raw and clean (R$)",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.01,
+   "passed": true,
+   "note": "Clean revenue must equal the source for the same orders"
+  },
+  {
+   "check_name": "Payments vs items + freight, % gap",
+   "severity": "warn",
+   "found": 0.018,
+   "allowed": 0.1,
+   "passed": true,
+   "note": "Two independent sources of the same total"
+  },
+  {
+   "check_name": "Orders where payment differs from items + freight by over R$1",
+   "severity": "warn",
+   "found": 247.0,
+   "allowed": 500.0,
+   "passed": true,
+   "note": "Left as recorded: the total gap is under 0.1%"
+  },
+  {
+   "check_name": "Customers missing from the customer table",
+   "severity": "stop",
+   "found": 0.0,
+   "allowed": 0.0,
+   "passed": true,
+   "note": ""
+  }
+ ],
+ "removed_orders": [
+  {
+   "outcome": "1. Removed: cancelled",
+   "orders": 625,
+   "item_value": 95235.27
+  },
+  {
+   "outcome": "2. Removed: unavailable",
+   "orders": 609,
+   "item_value": 2007.69
+  },
+  {
+   "outcome": "3. Removed: after data_end (partial months)",
+   "orders": 1,
+   "item_value": 145.0
+  },
+  {
+   "outcome": "4. Kept: valid orders",
+   "orders": 98206,
+   "item_value": 13494255.74
+  }
+ ],
+ "params": [
+  {
+   "cohort_start": "2017-01-01T00:00:00.000",
+   "repeat_window": 180,
+   "data_end": "2018-08-31T00:00:00.000"
+  }
+ ]
+}

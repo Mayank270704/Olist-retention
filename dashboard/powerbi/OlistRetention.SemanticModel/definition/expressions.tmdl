@@ -1,0 +1,8 @@
+/// Folder that holds customers.csv and orders.csv. Keep the backslash at the end.
+expression DataFolder = "M:\PROJECTS\olist-retention\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 802d3773-831a-4c8f-a806-0f880a65ab95
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

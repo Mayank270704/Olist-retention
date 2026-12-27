@@ -1,0 +1,228 @@
+/// One row per customer, described by their first order
+table Customers
+	lineageTag: f3918c03-4d16-42e9-a7f7-ede1c14642a5
+
+	/// Customers whose first order falls in the selected period.
+	measure 'New Customers' =
+			CALCULATE(
+			    COUNTROWS(Customers),
+			    USERELATIONSHIP(Customers[first_date], 'Date'[Date])
+			)
+		formatString: #,##0
+		lineageTag: d3240c8b-f362-4d40-acb6-f0808ec13c05
+
+	/// New customers whose first order was at least 180 days before the data ends, so everyone had the same time to come back.
+	measure 'Mature Customers' = CALCULATE([New Customers], Customers[is_mature] = TRUE())
+		formatString: #,##0
+		lineageTag: 41c69e8b-7ffb-4882-9a1e-9bf43046ad79
+
+	/// Mature customers who ordered again on a later day within 180 days.
+	measure 'Returned in 180 Days' = CALCULATE([Mature Customers], Customers[repeat_180] = TRUE())
+		formatString: #,##0
+		lineageTag: 81ed140f-eae8-453d-8489-b18a7d389a60
+
+	/// Share of mature customers who came back within 180 days. The main number of the project.
+	measure 'Repeat Rate 180d' = DIVIDE([Returned in 180 Days], [Mature Customers])
+		formatString: 0.00%
+		lineageTag: d1967332-abc6-4bc3-9e71-af47d95b4f67
+
+	/// Repeat Rate 180d, shown only when the last day of the period was watched for 180 days. Used in the monthly chart so a half-watched month is left out. Blank without a month.
+	measure 'Repeat Rate Complete Months' =
+			VAR LastDay = MAX('Date'[Date])
+			VAR DataEnd = CALCULATE(MAX('Date'[Date]), REMOVEFILTERS('Date'))
+			RETURN
+			    IF(LastDay + 180 <= DataEnd, [Repeat Rate 180d])
+		formatString: 0.00%
+		lineageTag: b868f126-19b8-4937-8973-0e71cc3132a2
+
+	/// Of mature customers whose first order was delivered, the share delivered after the promised date.
+	measure 'Late First Orders %' =
+			DIVIDE(
+			    CALCULATE([Mature Customers], Customers[delivery_status] = "Late"),
+			    CALCULATE([Mature Customers], Customers[delivery_status] IN {"On time", "Late"})
+			)
+		formatString: 0.00%
+		lineageTag: 098c607a-b0cf-4094-8825-31f16f8c2cf1
+
+	/// Average first-order review score (1 to 5) of mature customers. Customers without a review are left out.
+	measure 'Avg Review' =
+			CALCULATE(
+			    AVERAGE(Customers[review_score]),
+			    Customers[is_mature] = TRUE(),
+			    USERELATIONSHIP(Customers[first_date], 'Date'[Date])
+			)
+		formatString: 0.00
+		lineageTag: 02fd4e1b-7cdb-42b0-a6a4-93706462e3d4
+
+	/// Repeat rate of customers whose first order arrived on or before the promised date.
+	measure 'Repeat Rate On Time' = CALCULATE([Repeat Rate 180d], Customers[delivery_status] = "On time")
+		formatString: 0.00%
+		lineageTag: f58ab891-45a2-4ad3-bae8-f3379a8a2b41
+
+	/// Repeat rate of customers whose first order arrived after the promised date.
+	measure 'Repeat Rate Late' = CALCULATE([Repeat Rate 180d], Customers[delivery_status] = "Late")
+		formatString: 0.00%
+		lineageTag: 07de74db-80c0-4434-9198-ef2167b53530
+
+	/// Number given to each customer in the export
+	column customer_key
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 45445788-6634-41f1-8100-4c814306fc8b
+		summarizeBy: none
+		sourceColumn: customer_key
+
+	/// Date of the first order
+	column first_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b87faa1f-4820-48ee-befd-e19dcb4f3809
+		summarizeBy: none
+		sourceColumn: first_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Brazilian state of the first order
+	column state
+		dataType: string
+		lineageTag: 32fefd96-15aa-4b73-91b7-2db9e35c521d
+		summarizeBy: none
+		sourceColumn: state
+
+	/// City of the first order
+	column city
+		dataType: string
+		lineageTag: fdc3e17b-19f2-4afc-b991-9d24c384d6ff
+		summarizeBy: none
+		sourceColumn: city
+
+	/// Category with the highest spend in the first order
+	column category
+		dataType: string
+		lineageTag: 13158f86-7f6f-422a-9d18-248a296ebfc6
+		summarizeBy: none
+		sourceColumn: category
+
+	/// Items in the first order
+	column items
+		dataType: int64
+		formatString: 0
+		lineageTag: 7cf7cb48-23dc-41eb-be87-2b3273925673
+		summarizeBy: none
+		sourceColumn: items
+
+	/// Item value of the first order in R$, without freight
+	column item_value
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 8cefce4e-d0a3-4f1c-b174-5c7725abb25f
+		summarizeBy: none
+		sourceColumn: item_value
+
+	/// Review of the first order, 1 to 5. Blank when there is none
+	column review_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d402acd-d0b5-46df-8162-6ba6dd461ce7
+		summarizeBy: none
+		sourceColumn: review_score
+
+	/// Days from order to delivery
+	column delivery_days
+		dataType: int64
+		formatString: 0
+		lineageTag: b17bb1e5-7d4e-48ec-ae7c-b9135000c4b1
+		summarizeBy: none
+		sourceColumn: delivery_days
+
+	/// Days after the promised date. Negative means early
+	column days_late
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d073d26-e2ea-494f-b3e2-972c834fae43
+		summarizeBy: none
+		sourceColumn: days_late
+
+	/// Days until the next order on a later day. Blank when the customer never returned
+	column days_to_return
+		dataType: int64
+		formatString: 0
+		lineageTag: ad53ee64-8a8c-4a1e-9ac2-bd735312a8e9
+		summarizeBy: none
+		sourceColumn: days_to_return
+
+	/// True when the customer was watched for at least 180 days
+	column is_mature
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0436b4d0-68ea-45e7-914c-ee240a9ed6c9
+		summarizeBy: none
+		sourceColumn: is_mature
+
+	/// True when the customer ordered again within 180 days
+	column repeat_180
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 22679c61-50f1-4bb5-b7a4-0d1dd567cd46
+		summarizeBy: none
+		sourceColumn: repeat_180
+
+	/// On time, Late or No delivery date
+	column delivery_status
+		dataType: string
+		lineageTag: a278024e-6427-4f94-b22b-28027957bab1
+		summarizeBy: none
+		sourceColumn: delivery_status
+
+	/// How late the first order was
+	column delivery_group
+		dataType: string
+		lineageTag: 58ad4507-02e2-445e-a29d-a578dc12a6ab
+		summarizeBy: none
+		sourceColumn: delivery_group
+		sortByColumn: delivery_group_order
+
+	/// Sort order for delivery_group
+	column delivery_group_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c441d555-e3db-402f-8012-56e82692ddb7
+		summarizeBy: none
+		sourceColumn: delivery_group_order
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "customers.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    EmptyToNull = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				    Typed = Table.TransformColumnTypes(EmptyToNull, {
+				        {"customer_key", Int64.Type},
+				        {"first_date", type date},
+				        {"state", type text},
+				        {"city", type text},
+				        {"category", type text},
+				        {"items", Int64.Type},
+				        {"item_value", Currency.Type},
+				        {"review_score", Int64.Type},
+				        {"delivery_days", Int64.Type},
+				        {"days_late", Int64.Type},
+				        {"is_late", type logical},
+				        {"days_to_return", Int64.Type},
+				        {"is_mature", type logical},
+				        {"repeat_180", type logical}
+				    }, "en-US"),
+				    NiceCategory = Table.ReplaceValue(Typed, "_", " ", Replacer.ReplaceText, {"category"}),
+				    Status = Table.AddColumn(NiceCategory, "delivery_status", each if [is_late] = null then "No delivery date" else if [is_late] then "Late" else "On time", type text),
+				    GroupOrder = Table.AddColumn(Status, "delivery_group_order", each if [days_late] = null then 5 else if [days_late] <= 0 then 1 else if [days_late] <= 3 then 2 else if [days_late] <= 7 then 3 else 4, Int64.Type),
+				    Group = Table.AddColumn(GroupOrder, "delivery_group", each {"On time or early", "1-3 days late", "4-7 days late", "8+ days late", "No delivery date"}{[delivery_group_order] - 1}, type text),
+				    Result = Table.RemoveColumns(Group, {"is_late"})
+				in
+				    Result
+
+	annotation PBI_ResultType = Table
+
